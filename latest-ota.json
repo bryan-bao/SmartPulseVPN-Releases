@@ -1,17 +1,17 @@
 {
-    "version":  "2.7.0",
-    "buildId":  "20261231.160935",
-    "androidVersionCode":  20,
-    "publishedAt":  "2026-12-31T16:13:01.9280778+08:00",
-    "notes":  "支持异地远程云端热更（电脑后台零断流静默升、全品牌安卓 APP 内一键下载直装）与公共 Wi-Fi 同步口防盗锁",
+    "version":  "2.8.0",
+    "buildId":  "20261231.180847",
+    "androidVersionCode":  21,
+    "publishedAt":  "2026-12-31T18:15:13.6815057+08:00",
+    "notes":  "根治后台重载断连(ECONNRESET)与间歇丢包节点漏判；新增全格式订阅 100% 盲粘解析（sing-box / Surge / SIP008 / 混杂文本提链）、纯规则零密钥脱敏分享（sprules://）、手机自选 APP 物理直通与重启/升级自动恢复守护",
     "windows":  {
-                    "url":  "https://github.com/bryan-bao/SmartPulseVPN-Releases/releases/download/v2.7.0/SmartPulseVPN-Setup-windows-amd64.exe",
-                    "sha256":  "9e771536db06cf547dc560deaf804fd433fc9bb1257f2d62b09e37d65a3ca136",
-                    "size":  30159360
+                    "url":  "https://github.com/bryan-bao/SmartPulseVPN-Releases/releases/download/v2.8.0/SmartPulseVPN-Setup-windows-amd64.exe",
+                    "sha256":  "f8bdf1c2d5c14679761a09ca0e047a310a559cc3d91617c79bd58bf8d0602e49",
+                    "size":  30184960
                 },
     "android":  {
-                    "url":  "https://github.com/bryan-bao/SmartPulseVPN-Releases/releases/download/v2.7.0/SmartPulseVPN-android-universal.apk",
-                    "sha256":  "1dd6a2471ded662a351113a82a895e06a6ec5f7c14853025912f78a6fc1ec3e7",
-                    "size":  43734442
+                    "url":  "https://github.com/bryan-bao/SmartPulseVPN-Releases/releases/download/v2.8.0/SmartPulseVPN-android-universal.apk",
+                    "sha256":  "8b6e95e6b201b05365498c5a3700561e9001eed8c0b6c15d1d07a4ba82ee4aa5",
+                    "size":  43807311
                 }
 }
