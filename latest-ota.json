@@ -2,7 +2,7 @@
     "version":  "2.7.0",
     "buildId":  "20261231.160935",
     "androidVersionCode":  20,
-    "publishedAt":  "2026-12-31T16:10:52.2645351+08:00",
+    "publishedAt":  "2026-12-31T16:13:01.9280778+08:00",
     "notes":  "支持异地远程云端热更（电脑后台零断流静默升、全品牌安卓 APP 内一键下载直装）与公共 Wi-Fi 同步口防盗锁",
     "windows":  {
                     "url":  "https://github.com/bryan-bao/SmartPulseVPN-Releases/releases/download/v2.7.0/SmartPulseVPN-Setup-windows-amd64.exe",
