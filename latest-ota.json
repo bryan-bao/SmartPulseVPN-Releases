@@ -1,17 +1,17 @@
-﻿{
+{
     "version":  "2.7.0",
-    "buildId":  "20261231.155619",
+    "buildId":  "20261231.160935",
     "androidVersionCode":  20,
-    "publishedAt":  "2026-12-31T15:57:45.8181188+08:00",
+    "publishedAt":  "2026-12-31T16:10:52.2645351+08:00",
     "notes":  "支持异地远程云端热更（电脑后台零断流静默升、全品牌安卓 APP 内一键下载直装）与公共 Wi-Fi 同步口防盗锁",
     "windows":  {
                     "url":  "https://github.com/bryan-bao/SmartPulseVPN-Releases/releases/download/v2.7.0/SmartPulseVPN-Setup-windows-amd64.exe",
-                    "sha256":  "20cc23a44190a3eaba31e3261c9038c72c17f02d4a7e89b581903a400acf57f7",
+                    "sha256":  "9e771536db06cf547dc560deaf804fd433fc9bb1257f2d62b09e37d65a3ca136",
                     "size":  30159360
                 },
     "android":  {
                     "url":  "https://github.com/bryan-bao/SmartPulseVPN-Releases/releases/download/v2.7.0/SmartPulseVPN-android-universal.apk",
-                    "sha256":  "a3b5fdd78af4c4565329926728f82bebbb3b9a27bb91a3a508395a86895eaf6a",
-                    "size":  43731266
+                    "sha256":  "1dd6a2471ded662a351113a82a895e06a6ec5f7c14853025912f78a6fc1ec3e7",
+                    "size":  43734442
                 }
 }
